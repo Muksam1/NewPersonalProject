@@ -9,7 +9,7 @@ export default function Navbar() {
     { label: 'Home', path: '/' },
     { label: 'Service', path: '/service' },
     { label: 'About', path: '/about' },
-    { label: 'Trip plans', path: '/trip-plans' },
+    { label: 'Trip plans', path: '/TripPlans' },
   ];
 
   return (
