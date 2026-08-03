@@ -2,6 +2,7 @@ import Navbar from '../components/layout/Navbar';
 import HeroLeft from '../components/sections/HeroLeft';
 import HeroRight from '../components/sections/HeroRight';
 import SectionContainer from '../components/common/SectionContainer';
+import Reviews from '../components/common/Reviews';
 
 export default function Homepage() {
 	return (
@@ -11,6 +12,7 @@ export default function Homepage() {
 				<HeroLeft />
 				<HeroRight />
 			</SectionContainer>
+			
 		</div>
 	);
 }

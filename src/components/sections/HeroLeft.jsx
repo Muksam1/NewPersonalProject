@@ -26,7 +26,7 @@ export default function HeroLeft() {
 
         {/* Updated GitHub Redirect Link */}
         <Button
-          href="https://github.com/Muksam1?tab=repositories" // Replace with your actual GitHub profile or repo link
+          href="https://github.com/Muksam1?tab=repositories"
           target="_blank"
           rel="noopener noreferrer"
           variant="secondary"

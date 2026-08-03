@@ -36,7 +36,7 @@ export default function HeroRight() {
 
         {/* Clicking this redirects to the /funny-moments page component! */}
         
-          <Badge position="top-0 -left-25" title="Funny Moments" to="/funny-moments" />
+          <Badge position="top-0 -left-25" title="Boys Moments" to="/boys-moments" />
         <Badge position="top-50 -left-25" title="Top 5 Moments" />
         <Badge position="top-100 -left-25" title="Secrets" />
       
